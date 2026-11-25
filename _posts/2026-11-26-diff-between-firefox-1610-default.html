@@ -1,0 +1,586 @@
+---
+layout: post
+title: Diff between Firefox 161.0 default preference and Firefox 160.0
+author: cat_in_136
+tags:
+- pref diff
+- mozilla
+date: '2026-11-26T21:48:19+09:00'
+---
+<p>
+This article shows the difference between the default preferences of Firefox 161.0 and Firefox 160.0.
+The diff table below is generated using my small script <a href="https://github.com/cat-in-136/firefox-prefjs-surveyer">firefox-prefjs-surveyer</a>.
+</p>
+
+<div>
+  <table class="diff_firefox161_pref_diff">
+    <caption>Preference difference</caption>
+    <thead>
+    <tr><td>Pref</td><td>Firefox 160.0</td><td>Firefox 161.0</td></tr>
+    </thead>
+    <tbody>
+      <tr class="newkey">
+        <td>apz.<wbr />pan_<wbr />gesture.<wbr />buffer_<wbr />max_<wbr />age</td>
+        <td class="undefined">undefined</td>
+        <td>200</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>browser.<wbr />contentblocking.<wbr />introCount</td>
+        <td>99</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />highlightToSearch.<wbr />callout.<wbr />seen</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />highlightToSearch.<wbr />detectPageMenus</td>
+        <td class="undefined">undefined</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />highlightToSearch.<wbr />ignoredSites</td>
+        <td class="undefined">undefined</td>
+        <td>atlassian.<wbr />net,<wbr />docs.<wbr />google.<wbr />com,<wbr />read.<wbr />amazon.<wbr />com,<wbr />read.<wbr />readwise.<wbr />io,<wbr />hypothes.<wbr />is,<wbr />chatgpt.<wbr />com,<wbr />github.<wbr />com,<wbr />notion.<wbr />so,<wbr />notion.<wbr />site,<wbr />office.<wbr />com,<wbr />sharepoint.<wbr />com,<wbr />canva.<wbr />com,<wbr />figma.<wbr />com</td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />ipProtection.<wbr />features.<wbr />siteInclusions</td>
+        <td>false</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />migrate.<wbr />chrome.<wbr />history.<wbr />visit.<wbr />limit</td>
+        <td class="undefined">undefined</td>
+        <td>5</td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />caretBlinkTime</td>
+        <td>567</td>
+        <td>0</td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />discoverystream.<wbr />locale-weather-config</td>
+        <td>bg,<wbr />cs,<wbr />da,<wbr />de,<wbr />el,<wbr />en-CA,<wbr />en-GB,<wbr />en-US,<wbr />es-ES,<wbr />et,<wbr />fi,<wbr />fr,<wbr />hr,<wbr />hu,<wbr />is,<wbr />it,<wbr />lv,<wbr />nb-NO,<wbr />nl,<wbr />pl,<wbr />pt-PT,<wbr />ro,<wbr />sk,<wbr />sl,<wbr />sv-SE,<wbr />tr</td>
+        <td>ar,<wbr />bg,<wbr />cs,<wbr />da,<wbr />de,<wbr />el,<wbr />en-CA,<wbr />en-GB,<wbr />en-US,<wbr />es-ES,<wbr />et,<wbr />fi,<wbr />fr,<wbr />hr,<wbr />hu,<wbr />is,<wbr />it,<wbr />lv,<wbr />nb-NO,<wbr />nl,<wbr />pl,<wbr />pt-PT,<wbr />ro,<wbr />ru,<wbr />sk,<wbr />sl,<wbr />sv-SE,<wbr />tr,<wbr />zh-CN,<wbr />zh-TW</td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />discoverystream.<wbr />region-weather-config</td>
+        <td>AT,<wbr />BE,<wbr />BG,<wbr />CA,<wbr />CH,<wbr />CY,<wbr />CZ,<wbr />DE,<wbr />DK,<wbr />EE,<wbr />ES,<wbr />FI,<wbr />FR,<wbr />GB,<wbr />GR,<wbr />HR,<wbr />HU,<wbr />IE,<wbr />IS,<wbr />IT,<wbr />LI,<wbr />LT,<wbr />LV,<wbr />MT,<wbr />NL,<wbr />NO,<wbr />PL,<wbr />PT,<wbr />RO,<wbr />SE,<wbr />SG,<wbr />SI,<wbr />SK,<wbr />US</td>
+        <td>AT,<wbr />BE,<wbr />BG,<wbr />CA,<wbr />CH,<wbr />CY,<wbr />CZ,<wbr />DE,<wbr />DK,<wbr />EE,<wbr />ES,<wbr />FI,<wbr />FR,<wbr />GB,<wbr />GL,<wbr />GR,<wbr />HK,<wbr />HR,<wbr />HU,<wbr />IE,<wbr />IQ,<wbr />IS,<wbr />IT,<wbr />LI,<wbr />LT,<wbr />LV,<wbr />MT,<wbr />NL,<wbr />NO,<wbr />PL,<wbr />PT,<wbr />RO,<wbr />RU,<wbr />SE,<wbr />SI,<wbr />SK,<wbr />US</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />feeds.<wbr />framedwidgetsfeed</td>
+        <td class="undefined">undefined</td>
+        <td>true</td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />privacyInfo.<wbr />url</td>
+        <td class="uri">https://support.mozilla.org/1/firefox/160.0/Linux/en-US/sponsor-privacy</td>
+        <td class="uri">https://support.mozilla.org/1/firefox/161.0/Linux/en-US/sponsor-privacy</td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />section.<wbr />highlights.<wbr />rows</td>
+        <td>1</td>
+        <td>2</td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />sectionsLearnMore.<wbr />url</td>
+        <td class="uri">https://support.mozilla.org/1/firefox/160.0/Linux/en-US/firefox-new-tab-personalization</td>
+        <td class="uri">https://support.mozilla.org/1/firefox/161.0/Linux/en-US/firefox-new-tab-personalization</td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />support.<wbr />url</td>
+        <td class="uri">https://support.mozilla.org/1/firefox/160.0/Linux/en-US/new-tab</td>
+        <td class="uri">https://support.mozilla.org/1/firefox/161.0/Linux/en-US/new-tab</td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />topSitesGroupedPins</td>
+        <td>false</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />crossword.<wbr />endpoint</td>
+        <td class="uri">https://prod-games-particle.merino.prod.webservices.mozgcp.net/index.html</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />framed.<wbr />allowedHostSuffixes</td>
+        <td class="undefined">undefined</td>
+        <td>.<wbr />mozgcp.<wbr />net,.<wbr />mozilla.<wbr />com</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />framed.<wbr />endpoint.<wbr />prod</td>
+        <td class="undefined">undefined</td>
+        <td class="uri">https://merino.services.mozilla.com/api/v1/widgets/framed</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />framed.<wbr />endpoint.<wbr />stage</td>
+        <td class="undefined">undefined</td>
+        <td class="uri">https://merino.services.allizom.org/api/v1/widgets/framed</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />framed.<wbr />environment</td>
+        <td class="undefined">undefined</td>
+        <td>prod</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />home</td>
+        <td class="undefined">undefined</td>
+        <td></td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />pictureOfTheDay.<wbr />setAsWallpaper.<wbr />enabled</td>
+        <td>false</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />system.<wbr />wrexhamAFC.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />wrexhamAFC.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />wrexhamAFC.<wbr />size</td>
+        <td class="undefined">undefined</td>
+        <td></td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />newtabpage.<wbr />activity-stream.<wbr />widgets.<wbr />wrexhamAFC.<wbr />view</td>
+        <td class="undefined">undefined</td>
+        <td></td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />smartwindow.<wbr />auth.<wbr />guest.<wbr />mode</td>
+        <td class="undefined">undefined</td>
+        <td>fetch</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />smartwindow.<wbr />auth.<wbr />impl</td>
+        <td class="undefined">undefined</td>
+        <td>fxa</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />smartwindow.<wbr />firstrun.<wbr />singlePageWithAutoModel</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />smartwindow.<wbr />location.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />smartwindow.<wbr />manageTabs.<wbr />includeChatTab</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>browser.<wbr />smartwindow.<wbr />mistralRelease</td>
+        <td>true</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr>
+        <td>browser.<wbr />tabs.<wbr />groups.<wbr />alternateMenu</td>
+        <td>false</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>browser.<wbr />tabs.<wbr />groups.<wbr />onboardingCallouts.<wbr />enabled</td>
+        <td>false</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />urlbar.<wbr />quicksuggest.<wbr />ampTopPickScoreForLargeIcon</td>
+        <td class="undefined">undefined</td>
+        <td></td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>browser.<wbr />urlbar.<wbr />quicksuggest.<wbr />ampTopPickUseNovaIconSize</td>
+        <td>false</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />urlbar.<wbr />unifiedSearchButton.<wbr />historyInSearchMode</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>browser.<wbr />usedOnWindows10.<wbr />introURL</td>
+        <td></td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />widgets.<wbr />generated.<wbr />apiKey</td>
+        <td class="undefined">undefined</td>
+        <td></td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />widgets.<wbr />generated.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />widgets.<wbr />generated.<wbr />endpoint</td>
+        <td class="undefined">undefined</td>
+        <td></td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />widgets.<wbr />generated.<wbr />localPrompt</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />widgets.<wbr />generated.<wbr />loglevel</td>
+        <td class="undefined">undefined</td>
+        <td>Warn</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />widgets.<wbr />generated.<wbr />maxTurns</td>
+        <td class="undefined">undefined</td>
+        <td>20</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>browser.<wbr />widgets.<wbr />generated.<wbr />model</td>
+        <td class="undefined">undefined</td>
+        <td></td>
+      </tr>
+
+      <tr class="newkey">
+        <td>clipboard.<wbr />readCrossOriginCustomFormats.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr>
+        <td>dom.<wbr />clipboard.<wbr />customFormatSupport.<wbr />enabled</td>
+        <td>false</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>dom.<wbr />file.<wbr />allowMagicFiles</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>dom.<wbr />forms.<wbr />retain_<wbr />focus_<wbr />on_<wbr />disabled.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>dom.<wbr />fs.<wbr />writable_<wbr />file_<wbr />stream.<wbr />enabled</td>
+        <td>true</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>dom.<wbr />ipc.<wbr />processPrelaunch.<wbr />lowmem_<wbr />mb</td>
+        <td>4096</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>dom.<wbr />security.<wbr />trusted_<wbr />types.<wbr />readiness_<wbr />telemetry.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>dom.<wbr />serializer.<wbr />normalize_<wbr />inline_<wbr />style_<wbr />when_<wbr />copying.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>true</td>
+      </tr>
+
+      <tr>
+        <td>dom.<wbr />webgpu.<wbr />blocked-domains</td>
+        <td>easyeda.<wbr />com,*.<wbr />easyeda.<wbr />com</td>
+        <td></td>
+      </tr>
+
+      <tr class="newkey">
+        <td>extensions.<wbr />formautofill.<wbr />addresses.<wbr />storage.<wbr />rust.<wbr />migrationTestAttempts</td>
+        <td class="undefined">undefined</td>
+        <td>0</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>extensions.<wbr />formautofill.<wbr />creditCards.<wbr />storage.<wbr />rust.<wbr />migrationTestAttempts</td>
+        <td class="undefined">undefined</td>
+        <td>0</td>
+      </tr>
+
+      <tr>
+        <td>gfx.<wbr />font_<wbr />rendering.<wbr />fontconfig.<wbr />skip_<wbr />legacy_<wbr />fonts</td>
+        <td>false</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>gfx.<wbr />webrender.<wbr />path-aa.<wbr />samples</td>
+        <td class="undefined">undefined</td>
+        <td>8</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>gfx.<wbr />webrender.<wbr />paths</td>
+        <td class="undefined">undefined</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>gfx.<wbr />webrender.<wbr />paths.<wbr />swgl</td>
+        <td class="undefined">undefined</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>image.<wbr />decode.<wbr />defer_<wbr />if_<wbr />not_<wbr />visible</td>
+        <td class="undefined">undefined</td>
+        <td>true</td>
+      </tr>
+
+      <tr>
+        <td>javascript.<wbr />options.<wbr />experimental.<wbr />inline_<wbr />simple_<wbr />field_<wbr />initializers</td>
+        <td>false</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>layout.<wbr />css.<wbr />prefers-color-scheme.<wbr />meta-tag.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>layout.<wbr />css.<wbr />quotes.<wbr />match-parent.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr>
+        <td>layout.<wbr />css.<wbr />random.<wbr />enabled</td>
+        <td>false</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>layout.<wbr />css.<wbr />text-autospace-size.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr>
+        <td>layout.<wbr />css.<wbr />typed-om.<wbr />enabled</td>
+        <td>false</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>mathml.<wbr />font_<wbr />family_<wbr />math.<wbr />enabled</td>
+        <td>true</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>media.<wbr />peerconnection.<wbr />mtransport_<wbr />process</td>
+        <td>true</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>network.<wbr />http.<wbr />close_<wbr />connections_<wbr />on_<wbr />background</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr>
+        <td>network.<wbr />http.<wbr />dictionaries.<wbr />enable</td>
+        <td>false</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>network.<wbr />http.<wbr />happy_<wbr />eyeballs_<wbr />proxy_<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>network.<wbr />http.<wbr />http2.<wbr />max_<wbr />output_<wbr />queue_<wbr />size</td>
+        <td class="undefined">undefined</td>
+        <td>268435456</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>network.<wbr />http.<wbr />http3.<wbr />abe</td>
+        <td class="undefined">undefined</td>
+        <td>true</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>network.<wbr />http.<wbr />network_<wbr />access_<wbr />on_<wbr />socket_<wbr />process.<wbr />enabled</td>
+        <td>false</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr>
+        <td>network.<wbr />http.<wbr />upload_<wbr />copy_<wbr />max_<wbr />segment_<wbr />size</td>
+        <td>4096</td>
+        <td>65536</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>network.<wbr />max_<wbr />socket_<wbr />process_<wbr />failed_<wbr />count</td>
+        <td>1</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>network.<wbr />process.<wbr />enabled</td>
+        <td>true</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>network.<wbr />proxy.<wbr />parse_<wbr />pac_<wbr />on_<wbr />socket_<wbr />process</td>
+        <td>false</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>network.<wbr />send_<wbr />ODA_<wbr />to_<wbr />content_<wbr />directly</td>
+        <td>true</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>network.<wbr />trr.<wbr />preconnect_<wbr />allow_<wbr />rfc1918</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>nimbus.<wbr />profilesdatastoreservice.<wbr />enabled</td>
+        <td>true</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>nimbus.<wbr />profilesdatastoreservice.<wbr />read.<wbr />enabled</td>
+        <td>true</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>nimbus.<wbr />profilesdatastoreservice.<wbr />sync.<wbr />enabled</td>
+        <td>true</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>privacy.<wbr />trackingprotection.<wbr />content.<wbr />testing.<wbr />use_<wbr />test_<wbr />trackers_<wbr />engines</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>security.<wbr />sandbox.<wbr />socket.<wbr />process.<wbr />level</td>
+        <td>2</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>security.<wbr />utility_<wbr />pkcs11_<wbr />module_<wbr />process.<wbr />scan_<wbr />delay_<wbr />ms</td>
+        <td class="undefined">undefined</td>
+        <td>3000</td>
+      </tr>
+
+      <tr class="oldkey">
+        <td>toolkit.<wbr />telemetry.<wbr />debugSlowSql</td>
+        <td>false</td>
+        <td class="undefined">undefined</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>webgl.<wbr />workarounds.<wbr />finish-before-blitframebuffer-with-multiple-attachments</td>
+        <td class="undefined">undefined</td>
+        <td>0</td>
+      </tr>
+
+      <tr class="newkey">
+        <td>widget.<wbr />swipe.<wbr />touchscreen.<wbr />enabled</td>
+        <td class="undefined">undefined</td>
+        <td>false</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+</div>
+
+<style type="text/css"><!-- /* --><![CDATA[ /* */
+table.diff_firefox161_pref_diff { border-collapse: collapse; font-size: x-small; overflow: auto; }
+table.diff_firefox161_pref_diff td { border: 1px solid #ddd; padding: 1px; vertical-align: top; }
+table.diff_firefox161_pref_diff thead td { background-color: #ddd; font-weight: bold; }
+table.diff_firefox161_pref_diff td.json,
+table.diff_firefox161_pref_diff td.uri,
+table.diff_firefox161_pref_diff td.dump { word-break: break-all; }
+table.diff_firefox161_pref_diff td.undefined { color: #888; font-style: italic; }
+table.diff_firefox161_pref_diff tr.sameval td:first-child { color: #444; }
+table.diff_firefox161_pref_diff tr.newkey  td:first-child { text-decoration: underline;    }
+table.diff_firefox161_pref_diff tr.oldkey  td:first-child { text-decoration: line-through; }
+table.diff_firefox161_pref_diff tbody tr:hover { background-color: #eee; }
+table.diff_firefox161_pref_diff tbody tr { transition: background 0.125s ease-in-out 0s; }
+/* ]]><!-- */ --></style>
